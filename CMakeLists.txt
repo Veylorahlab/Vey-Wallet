@@ -10,7 +10,7 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 set(PACKAGE_NAME ${PROJECT_NAME})
-set(PACKAGE_BUGREPORT "https://github.com/Veylorahlab/Vey-Wallet-/issues")
+set(PACKAGE_BUGREPORT "https://github.com/Veylorahlab/Vey-Wallet/issues")
 set(PACKAGE_URL "https://www.veylorah.co.uk/")
 set(COPYRIGHT_YEAR "2026")
 set(COPYRIGHT_HOLDERS "The Monero Project")

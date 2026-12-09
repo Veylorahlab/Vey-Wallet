@@ -13,7 +13,7 @@ This document is written for developers and users interested in learning how Vey
   - Review the diff of any altered package to mitigate the risk of supply chain attacks
 - Update compilers and security flags for better binary security
 - Reduce the number of third-party dependencies
-- Keep the [website](https://github.com/Veylorahlab/Vey-Wallet--site/blob/master/mirrors.txt) VPS up-to-date and secure
+- Keep the [website](https://github.com/Veylorahlab/Vey-Wallet-site/blob/master/mirrors.txt) VPS up-to-date and secure
 - Contact relevant authorities to take [phishing sites](https://gist.github.com/tobtoht/4039fa3cf922d4fe8bca2f8e3ddac63b) offline
 - Make improvements to the [release process](RELEASE.md)
 
@@ -46,7 +46,7 @@ Goals:
 - Ensure releases are reproducible and stay that way
 - Upload source archives to the fallback mirror
 
-To learn more about Vey Wallet's build system, see: [`contrib/guix/README.md`](https://github.com/Veylorahlab/Vey-Wallet-/blob/master/contrib/guix/README.md)
+To learn more about Vey Wallet's build system, see: [`contrib/guix/README.md`](https://github.com/Veylorahlab/Vey-Wallet/blob/master/contrib/guix/README.md)
 
 [Bootstrappable builds](https://bootstrappable.org/) are a requirement for all release builds since version 2.2.2. 
 Our Guix time-machine is currently pinned at a commit which implements the 

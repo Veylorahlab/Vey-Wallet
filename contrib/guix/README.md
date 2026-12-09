@@ -13,10 +13,10 @@ Guix allows us to modify any detail about our build environment with ease.
 Unlike [Gitian](https://github.com/devrandom/gitian-builder), we are not limited to the package set of a particular Ubuntu version.
 With Guix, we can configure our toolchains to use the latest compilers while still targeting older versions of glibc.
 We drastically reduce our supply chain attack surface by only including the package we need in our build environment, and nothing else.
-Packages that are not available in Guix can easily be defined in the [manifest](https://github.com/Veylorahlab/Vey-Wallet-/blob/master/contrib/guix/manifest.scm) or upstreamed.
+Packages that are not available in Guix can easily be defined in the [manifest](https://github.com/Veylorahlab/Vey-Wallet/blob/master/contrib/guix/manifest.scm) or upstreamed.
 
 Vey Wallet releases are independently reproduced and cryptographically attested to by multiple contributors.
-You can submit attestations to the [vey-wallet-sigs](https://github.com/Veylorahlab/Vey-Wallet--sigs) repo.
+You can submit attestations to the [vey-wallet-sigs](https://github.com/Veylorahlab/Vey-Wallet-sigs) repo.
 
 # Requirements
 
@@ -45,7 +45,7 @@ chmod +x guix-install.sh
 ### Clone Vey Wallet
 
 ```bash
-$ git clone https://github.com/Veylorahlab/Vey-Wallet-
+$ git clone https://github.com/Veylorahlab/Vey-Wallet
 $ cd vey-wallet
 ```
 

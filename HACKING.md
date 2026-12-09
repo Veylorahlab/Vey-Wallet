@@ -88,7 +88,7 @@ brew services restart tor
 ### Clone Vey Wallet
 
 ```bash
-git clone http://github.com/Veylorahlab/Vey-Wallet-.git
+git clone http://github.com/Veylorahlab/Vey-Wallet.git
 cd vey-wallet
 git submodule update --init --recursive
 ```

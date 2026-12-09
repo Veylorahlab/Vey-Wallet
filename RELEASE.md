@@ -20,7 +20,7 @@
   - `git push --tags origin master`
 - Run `guix` builds in a clean repo:
   - ```bash
-    git clone https://github.com/Veylorahlab/Vey-Wallet-.git
+    git clone https://github.com/Veylorahlab/Vey-Wallet.git
     cd vey-wallet
     git checkout <TAG>
     git submodule update --init --recursive
