@@ -1,0 +1,6 @@
+[submodule "veylorah"]
+	path = veylorah
+	url = https://github.com/Veylorahlab/veylorah.git
+[submodule "src/third-party/polyseed"]
+	path = src/third-party/polyseed
+	url = https://github.com/tevador/polyseed.git

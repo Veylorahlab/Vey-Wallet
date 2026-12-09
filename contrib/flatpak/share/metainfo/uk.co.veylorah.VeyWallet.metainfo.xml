@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+    <id>uk.co.veylorah.VeyWallet</id>
+    <name>Vey Wallet</name>
+    <summary>Veylorah desktop wallet</summary>
+    <metadata_license>CC0-1.0</metadata_license>
+    <project_license>BSD-3-Clause</project_license>
+    <categories>
+        <category>Network</category>
+        <category>Qt</category>
+        <category>Finance</category>
+        <category>Office</category>
+    </categories>
+    <description>
+        <p>Vey Wallet is a Veylorah wallet for desktop with the following features:</p>
+        <ul>
+            <li>
+                Easy-to-use, small and fast - Vey Wallet
+                runs well on any modern hardware, including virtual machines
+                and live operating systems.
+            </li>
+            <li>
+                Beginner friendly, but also caters to advanced Veylorah
+                users by providing a feature set that is on par with the official CLI.
+            </li>
+            <li>
+                Ships with sane defaults that suit most users, but
+                can also be configured for high or uncommon threat models.
+            </li>
+            <li>
+                Serves as a testing grounds for experimental features
+                that may later be adopted in the reference wallets.
+            </li>
+        </ul>
+    </description>
+    <launchable type="desktop-id">uk.co.veylorah.VeyWallet.desktop</launchable>
+    <screenshots>
+        <screenshot type="default">
+            <image>https://www.veylorah.co.uk/img/receive_light.png</image>
+        </screenshot>
+    </screenshots>
+    <url type="homepage">https://www.veylorah.co.uk/</url>
+    <url type="bugtracker">https://github.com/Veylorahlab/Vey-Wallet-</url>
+    <url type="donation">https://www.veylorah.co.uk/guides/donate</url>
+    <url type="contact">https://www.veylorah.co.uk/guides/report-an-issue</url>
+    <url type="help">https://www.veylorah.co.uk</url>
+    <url type="vcs-browser">https://github.com/Veylorahlab/Vey-Wallet-</url>
+</component>

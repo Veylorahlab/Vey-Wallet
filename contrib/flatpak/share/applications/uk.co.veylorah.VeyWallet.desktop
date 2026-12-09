@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Vey Wallet
+GenericName=Veylorah Wallet
+Comment=A free Veylorah desktop wallet
+Icon=uk.co.veylorah.VeyWallet
+Exec=/app/startup
+Terminal=false
+Categories=Network;Qt;Finance
+StartupNotify=false
+StartupWMClass=vey-wallet

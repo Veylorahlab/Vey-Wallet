@@ -1,0 +1,13 @@
+diff --git a/src/plugins/platforms/cocoa/qcocoacursor.mm b/src/plugins/platforms/cocoa/qcocoacursor.mm
+index 05061823a57..6811958ec0b 100644
+--- a/src/plugins/platforms/cocoa/qcocoacursor.mm
++++ b/src/plugins/platforms/cocoa/qcocoacursor.mm
+@@ -155,7 +155,7 @@ NSCursor *QCocoaCursor::convertCursor(QCursor *cursor)
+     case Qt::SizeHorCursor:
+     case Qt::SizeBDiagCursor:
+     case Qt::SizeFDiagCursor: {
+-#if QT_APPLE_SDK_EQUAL_OR_ABOVE(MACOS(15))
++#if 0
+         if (@available(macOS 15, *)) {
+             auto position = [newShape]{
+                 switch (newShape) {
